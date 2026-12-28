@@ -1,0 +1,54 @@
+name: Deploy static portfolio to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Build static publish directory
+        run: |
+          rm -rf static/assets static/uploads
+          mkdir -p static/assets/css static/assets/js static/assets/images
+          mkdir -p static/uploads/home-slider static/uploads/projects static/uploads/photo
+          cp assets/css/style.css static/assets/css/
+          cp assets/js/main.js static/assets/js/
+          cp assets/images/favicon.svg static/assets/images/
+          cp uploads/home-slider/*.webp static/uploads/home-slider/
+          cp uploads/projects/selected-work-landmark.webp static/uploads/projects/
+          cp uploads/photo/cherinet-lema-profile.png static/uploads/photo/
+          test -f static/assets/css/style.css
+          test -f static/assets/js/main.js
+          test -f static/uploads/home-slider/hero-01.webp
+          test -f static/project-details.html
+          test -f static/uploads/photo/cherinet-lema-profile.png
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload static artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: static
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

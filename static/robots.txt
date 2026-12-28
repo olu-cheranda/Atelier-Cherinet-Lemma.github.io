@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://olu-cheranda.github.io/Atelier-Cherinet-Lemma.github.io/sitemap.xml
