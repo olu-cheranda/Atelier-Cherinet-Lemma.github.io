@@ -7,11 +7,11 @@
   <meta name="description" content="Selected architecture, art and visual design project by Atelier Cherinet Lema.">
   <link rel="canonical" href="https://olu-cheranda.github.io/Atelier-Cherinet-Lemma.github.io/project-details.html">
   <meta name="theme-color" content="#25585a">
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -39,8 +39,8 @@
     <div class="img-section">
       <h2>Project image</h2>
       <div class="img-grid">
-        <a href="uploads/projects/selected-work-landmark.webp" data-lightbox data-caption="Architectural Landmark">
-          <img id="projectImage" src="uploads/projects/selected-work-landmark.webp" alt="Modern architectural landmark" width="1405" height="717" loading="lazy">
+        <a href="selected-work-landmark.webp" data-lightbox data-caption="Architectural Landmark">
+          <img id="projectImage" src="selected-work-landmark.webp" alt="Modern architectural landmark" width="1405" height="717" loading="lazy">
           <small id="projectCaption">Architectural Landmark</small>
         </a>
       </div>
@@ -59,14 +59,14 @@
   </div>
   <p class="copyright">© 2026 Atelier Cherinet Lema. All rights reserved.</p>
 </footer>
-<script src="assets/js/main.js" defer></script>
+<script src="main.js" defer></script>
 <script>
   const projects = [
-    { id: 'architectural-landmark', title: 'Architectural Landmark', category: 'Architecture', year: '2026', image: 'uploads/projects/selected-work-landmark.webp', alt: 'Modern architectural landmark', width: 1405, height: 717, overview: 'Selected architectural work by Atelier Cherinet Lema.' },
-    { id: 'interior-art', title: 'Interior Art & Atmosphere', category: 'Art', year: '2026', image: 'uploads/home-slider/hero-02.webp', alt: 'Colorful interior mural', width: 768, height: 1024, overview: 'Selected art and atmosphere work by Atelier Cherinet Lema.' },
-    { id: 'visual-storytelling', title: 'Visual Storytelling', category: 'Visual Design', year: '2026', image: 'uploads/home-slider/hero-03.webp', alt: 'Large-scale visual storytelling artwork', width: 768, height: 1024, overview: 'Selected visual storytelling work by Atelier Cherinet Lema.' },
-    { id: 'cultural-portrait', title: 'Cultural Portrait', category: 'Art', year: '2026', image: 'uploads/home-slider/hero-04.webp', alt: 'Detailed cultural portrait artwork', width: 640, height: 640, overview: 'Selected portrait artwork by Atelier Cherinet Lema.' },
-    { id: 'creative-studio', title: 'Creative Studio', category: 'Visual Design', year: '2026', image: 'uploads/home-slider/hero-05.webp', alt: 'Creative studio collage', width: 768, height: 1152, overview: 'Selected visual design work by Atelier Cherinet Lema.' }
+    { id: 'architectural-landmark', title: 'Architectural Landmark', category: 'Architecture', year: '2026', image: 'selected-work-landmark.webp', alt: 'Modern architectural landmark', width: 1405, height: 717, overview: 'Selected architectural work by Atelier Cherinet Lema.' },
+    { id: 'interior-art', title: 'Interior Art & Atmosphere', category: 'Art', year: '2026', image: 'hero-02.webp', alt: 'Colorful interior mural', width: 768, height: 1024, overview: 'Selected art and atmosphere work by Atelier Cherinet Lema.' },
+    { id: 'visual-storytelling', title: 'Visual Storytelling', category: 'Visual Design', year: '2026', image: 'hero-03.webp', alt: 'Large-scale visual storytelling artwork', width: 768, height: 1024, overview: 'Selected visual storytelling work by Atelier Cherinet Lema.' },
+    { id: 'cultural-portrait', title: 'Cultural Portrait', category: 'Art', year: '2026', image: 'hero-04.webp', alt: 'Detailed cultural portrait artwork', width: 640, height: 640, overview: 'Selected portrait artwork by Atelier Cherinet Lema.' },
+    { id: 'creative-studio', title: 'Creative Studio', category: 'Visual Design', year: '2026', image: 'hero-05.webp', alt: 'Creative studio collage', width: 768, height: 1152, overview: 'Selected visual design work by Atelier Cherinet Lema.' }
   ];
 
   const requested = new URLSearchParams(location.search).get('project');
